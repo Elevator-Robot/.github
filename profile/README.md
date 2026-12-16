@@ -1,15 +1,35 @@
 <div align="center">
   
-  ![Elevator Robot logo](https://github.com/Elevator-Robot.png?size=220)
+  <pre>
+╔══════════════════════════════════════════════════════════════════════════╗
+║ ███████╗ ██╗      ███████╗ ██╗   ██╗ █████╗  ████████╗ █████╗  ██████╗   ║
+║ ██╔════╝ ██║      ██╔════╝ ██║   ██║██╔══██╗ ╚══██╔══╝██╔══██╗ ██╔══██╗  ║
+║ █████╗   ██║      █████╗   ██║   ██║███████║    ██║   ██║  ██║ ██████╔╝  ║
+║ ██╔══╝   ██║      ██╔══╝   ╚██╗ ██╔╝██╔══██║    ██║   ██║  ██║ ██╔══██╗  ║
+║ ███████╗ ███████╗ ███████╗  ╚████╔╝ ██║  ██║    ██║   ╚██████╝ ██║  ██║  ║
+║ ╚══════╝ ╚══════╝ ╚══════╝   ╚═══╝  ╚═╝  ╚═╝    ╚═╝    ╚════╝  ╚═╝  ╚═╝  ║
+║                                                                          ║
+║ ██████╗   █████╗  ██████╗   █████╗  ████████╗                            ║
+║ ██╔══██╗ ██╔══██╗ ██╔══██╗ ██╔══██╗ ╚══██╔══╝                            ║
+║ ██████╔╝ ██║  ██║ ██████╔╝ ██║  ██║    ██║                               ║
+║ ██╔══██╗ ██║  ██║ ██╔══██╗ ██║  ██║    ██║                               ║
+║ ██║  ██║ ╚██████╝ ██████╔╝ ╚██████╝    ██║                               ║
+║ ╚═╝  ╚═╝  ╚════╝  ╚═════╝   ╚════╝     ╚═╝                               ║
+╚══════════════════════════════════════════════════════════════════════════╝
+</pre>
+<img width="2864" height="312" alt="software-studio-transparent" src="https://github.com/user-attachments/assets/d54c1281-65fe-49ba-a341-4f2cdf1102fd" />
 
-# Elevator Robot
 
-**Software Studio**
-
----
-
-We craft innovative digital experiences, build tools that push boundaries, and explore new possibilities in interactive software.
-
-[elevatorrobot.com](https://elevatorrobot.com)
+<pre>
+┌────────────────────────────────────────────────────────┐
+│                                                        │
+│  We craft innovative digital experiences               │
+│  We build tools that push boundaries                   │
+│  We explore new possibilities in interactive software  │
+│                                                        │
+│  https://elevatorrobot.com                             │
+│                                                        │
+└────────────────────────────────────────────────────────┘
+</pre>
 
 </div>
